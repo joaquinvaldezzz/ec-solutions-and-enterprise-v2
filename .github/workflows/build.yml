@@ -28,8 +28,6 @@ jobs:
           restore-keys: |
             ${{ runner.os }}-nextjs-${{ hashFiles('**/bun.lockb') }}-
 
-      # No lockfile, like a fresh `npx untitledui init`: the build must pass with
-      # the latest versions package.json allows.
       - name: Install dependencies
         run: bun install
 
