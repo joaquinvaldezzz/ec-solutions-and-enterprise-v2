@@ -31,7 +31,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" suppressHydrationWarning>
-      <body className={cx(inter.variable, "bg-primary text-pretty antialiased")}>
+      <body className={cx(inter.variable, "bg-primary text-pretty")}>
         <RouteProvider>
           <Theme>{children}</Theme>
         </RouteProvider>
