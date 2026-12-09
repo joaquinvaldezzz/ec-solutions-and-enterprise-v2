@@ -32,7 +32,7 @@ export const TagAvatar = ({
     <div
       className={cx(
         "relative inline-flex size-4 shrink-0 items-center justify-center overflow-hidden rounded-full bg-tertiary",
-        contrastBorder && "outline-[0.5px] -outline-offset-[0.5px] outline-black/16",
+        contrastBorder && "outline-[0.5px] outline-offset-[-0.5px] outline-black/16",
         className,
       )}
     >

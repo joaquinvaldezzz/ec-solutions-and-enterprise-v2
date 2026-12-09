@@ -3,7 +3,7 @@
 import type { SVGProps } from "react";
 
 const V0Icon = ({ grayscale, ...props }: SVGProps<SVGSVGElement> & { grayscale?: boolean }) => {
-  const fillClass = grayscale ? "fill-fg-quaternary" : "fill-[#000]";
+  const fillClass = grayscale ? "fill-fg-quaternary" : "fill-black";
 
   return (
     <svg width="20" height="20" viewBox="0 0 20 20" fill="none" {...props}>

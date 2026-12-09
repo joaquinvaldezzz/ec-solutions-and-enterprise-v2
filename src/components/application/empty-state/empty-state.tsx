@@ -237,7 +237,7 @@ const AvatarRadius = ({ avatars = [], ...props }: AvatarRadiusProps) => {
             <img
               src={avatar.src}
               alt=""
-              className="size-full rounded-full object-cover outline-[0.5px] -outline-offset-[0.5px] outline-black/16"
+              className="size-full rounded-full object-cover outline-[0.5px] outline-offset-[-0.5px] outline-black/16"
             />
           </div>
         );
@@ -270,7 +270,7 @@ const AvatarRow = ({ avatars = [], children, ...props }: AvatarRowProps) => {
     <div
       key={key}
       className={cx(
-        "relative shrink-0 overflow-hidden outline-[0.5px] -outline-offset-[0.5px] outline-black/16 before:absolute before:inset-0 before:rounded-[inherit] before:border before:border-white/32 before:mask-[linear-gradient(to_bottom,black_0%,transparent_25%,transparent_75%,black_100%)]",
+        "relative shrink-0 overflow-hidden outline-[0.5px] outline-offset-[-0.5px] outline-black/16 before:absolute before:inset-0 before:rounded-[inherit] before:border before:border-white/32 before:mask-[linear-gradient(to_bottom,black_0%,transparent_25%,transparent_75%,black_100%)]",
         sizeClass,
       )}
     >
@@ -342,7 +342,7 @@ const AvatarGrid = ({ avatars = [], ...props }: AvatarGridProps) => {
     >
       <div
         className={cx(
-          "relative size-full overflow-hidden outline-[0.5px] -outline-offset-[0.5px] outline-black/16 before:absolute before:inset-0 before:rounded-[inherit] before:border before:border-white/32 before:mask-[linear-gradient(to_bottom,black_0%,transparent_25%,transparent_75%,black_100%)]",
+          "relative size-full overflow-hidden outline-[0.5px] outline-offset-[-0.5px] outline-black/16 before:absolute before:inset-0 before:rounded-[inherit] before:border before:border-white/32 before:mask-[linear-gradient(to_bottom,black_0%,transparent_25%,transparent_75%,black_100%)]",
           config.inner,
         )}
       >

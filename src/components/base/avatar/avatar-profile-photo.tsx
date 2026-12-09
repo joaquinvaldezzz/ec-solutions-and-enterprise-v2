@@ -11,7 +11,7 @@ const styles = {
   sm: {
     root: "size-18 p-0.75",
     rootWithPlaceholder: "p-1",
-    content: "outline-[0.5px] -outline-offset-[0.5px] before:border",
+    content: "outline-[0.5px] outline-offset-[-0.5px] before:border",
     icon: "size-9",
     initials: "text-display-sm font-semibold",
     badge: "bottom-0.5 right-0.5",
@@ -19,7 +19,7 @@ const styles = {
   md: {
     root: "size-24 p-1",
     rootWithPlaceholder: "p-1.25",
-    content: "shadow-xl outline-[0.75px] -outline-offset-[0.75px] before:border-[1.5px]",
+    content: "shadow-xl outline-[0.75px] outline-offset-[-0.75px] before:border-[1.5px]",
     icon: "size-12",
     initials: "text-display-md font-semibold",
     badge: "bottom-1 right-1",
@@ -27,7 +27,7 @@ const styles = {
   lg: {
     root: "size-40 p-1.5",
     rootWithPlaceholder: "p-1.75",
-    content: "shadow-2xl outline-[0.75px] -outline-offset-[0.75px] before:border-[1.5px]",
+    content: "shadow-2xl outline-[0.75px] outline-offset-[-0.75px] before:border-[1.5px]",
     icon: "size-20",
     initials: "text-display-xl font-semibold",
     badge: "bottom-2 right-2",

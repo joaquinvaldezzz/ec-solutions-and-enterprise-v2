@@ -79,14 +79,14 @@ export const CalendarCell = ({
             isSelected &&
             isBeforeEnd &&
             isRangeCalendar &&
-            "after:absolute after:inset-0 after:translate-x-full after:bg-gradient-to-l after:from-transparent after:to-bg-secondary in-[[role=gridcell]:last-child]:after:hidden",
+            "after:absolute after:inset-0 after:translate-x-full after:bg-linear-to-l after:from-transparent after:to-bg-secondary in-[[role=gridcell]:last-child]:after:hidden",
 
           // Show gradient on first day of month if it's within the selected range.
           isFirstDayOfMonth &&
             isSelected &&
             isAfterStart &&
             isRangeCalendar &&
-            "after:absolute after:inset-0 after:-translate-x-full after:bg-gradient-to-r after:from-transparent after:to-bg-secondary in-[[role=gridcell]:first-child]:after:hidden",
+            "after:absolute after:inset-0 after:-translate-x-full after:bg-linear-to-r after:from-transparent after:to-bg-secondary in-[[role=gridcell]:first-child]:after:hidden",
         );
       }}
     >

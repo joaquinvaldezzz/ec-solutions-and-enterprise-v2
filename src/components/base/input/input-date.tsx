@@ -11,8 +11,11 @@ import {
 } from "react-aria-components";
 
 import type { ComponentType, HTMLAttributes, ReactNode, Ref } from "react";
-import type { DateInputProps as AriaDateInputProps } from "react-aria-components";
-import type { DateFieldProps as AriaDateFieldProps, DateValue } from "react-aria-components";
+import type {
+  DateFieldProps as AriaDateFieldProps,
+  DateInputProps as AriaDateInputProps,
+  DateValue,
+} from "react-aria-components";
 
 import { Tooltip, TooltipTrigger } from "../tooltip/tooltip";
 import { HintText } from "./hint-text";
