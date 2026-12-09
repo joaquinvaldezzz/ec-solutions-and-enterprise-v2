@@ -6,6 +6,8 @@
     "build": "next build",
     "dev": "next dev",
     "format": "prettier --write .",
+    "lint": "oxlint",
+    "lint:fix": "oxlint --fix",
     "start": "next start"
   },
   "dependencies": {
@@ -41,6 +43,7 @@
     "@types/node": "^26.6.3",
     "@types/react": "^19.3.0",
     "@types/react-dom": "^19.3.0",
+    "oxlint": "^1.97.0",
     "postcss": "^8.5.28",
     "postcss-loader": "^8.2.1",
     "prettier": "^3.10.2",
