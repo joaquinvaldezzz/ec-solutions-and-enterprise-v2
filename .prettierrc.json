@@ -21,6 +21,7 @@
     "^@/content/(.*)$",
     "^@/config/(.*)$",
     "^@/lib/(.*)$",
+    "^@/utils/(.*)$",
     "^@/hooks/(.*)$",
     "^@/components/ui/(.*)$",
     "^@/components/(.*)$",
