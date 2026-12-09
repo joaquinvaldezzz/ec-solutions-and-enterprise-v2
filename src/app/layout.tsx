@@ -4,9 +4,9 @@ import { Theme } from "@/providers/theme";
 
 import type { Metadata, Viewport } from "next";
 
-import "@/styles/globals.css";
-
 import { cx } from "@/utils/cx";
+
+import "@/styles/globals.css";
 
 const inter = Inter({
   subsets: ["latin"],
@@ -31,7 +31,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" suppressHydrationWarning>
-      <body className={cx(inter.variable, "bg-primary antialiased")}>
+      <body className={cx(inter.variable, "bg-primary text-pretty antialiased")}>
         <RouteProvider>
           <Theme>{children}</Theme>
         </RouteProvider>
