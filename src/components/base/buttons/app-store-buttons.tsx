@@ -1,8 +1,8 @@
 "use client";
 
-import { cx } from "@/utils/cx";
-
 import type { AnchorHTMLAttributes } from "react";
+
+import { cx } from "@/utils/cx";
 
 export const GooglePlayButton = ({
   size = "md",

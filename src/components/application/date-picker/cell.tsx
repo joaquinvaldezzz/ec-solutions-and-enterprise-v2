@@ -1,6 +1,5 @@
 "use client";
 
-import { cx } from "@/utils/cx";
 import { getDayOfWeek, getLocalTimeZone, isToday } from "@internationalized/date";
 import {
   CalendarCell as AriaCalendarCell,
@@ -10,6 +9,8 @@ import {
 } from "react-aria-components";
 
 import type { CalendarCellProps as AriaCalendarCellProps } from "react-aria-components";
+
+import { cx } from "@/utils/cx";
 
 interface CalendarCellProps extends AriaCalendarCellProps {
   /** Whether the calendar is a range calendar. */

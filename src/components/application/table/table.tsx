@@ -1,7 +1,6 @@
 "use client";
 
 import { createContext, isValidElement, useContext } from "react";
-import { cx } from "@/utils/cx";
 import {
   ArrowDown,
   ChevronSelectorVertical,
@@ -38,6 +37,7 @@ import type {
   TableProps as AriaTableProps,
 } from "react-aria-components";
 
+import { cx } from "@/utils/cx";
 import { Badge } from "@/components/base/badges/badges";
 import { Checkbox } from "@/components/base/checkbox/checkbox";
 import { Dropdown } from "@/components/base/dropdown/dropdown";

@@ -1,10 +1,10 @@
 "use client";
 
-import { cx } from "@/utils/cx";
 import { X as CloseX } from "@untitledui/icons";
 
 import type { MouseEventHandler, ReactNode } from "react";
 
+import { cx } from "@/utils/cx";
 import { Dot } from "@/components/foundations/dot-icon";
 
 import type {

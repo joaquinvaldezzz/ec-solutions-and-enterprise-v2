@@ -1,10 +1,10 @@
 "use client";
 
-import { cx } from "@/utils/cx";
 import { Pressable } from "react-aria-components";
 
 import type { FC, MouseEventHandler, ReactNode } from "react";
 
+import { cx } from "@/utils/cx";
 import { Tooltip } from "@/components/base/tooltip/tooltip";
 
 interface NavButtonProps {

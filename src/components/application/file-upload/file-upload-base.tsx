@@ -1,7 +1,6 @@
 "use client";
 
 import { useId, useRef, useState } from "react";
-import { cx } from "@/utils/cx";
 import { FileIcon as FileTypeIcon } from "@untitledui/file-icons";
 import { CheckCircle, Trash01, UploadCloud02, XCircle } from "@untitledui/icons";
 import { AnimatePresence, motion } from "motion/react";
@@ -9,6 +8,7 @@ import { AnimatePresence, motion } from "motion/react";
 import type { ComponentProps, ComponentPropsWithRef } from "react";
 import type { FileIcon } from "@untitledui/file-icons";
 
+import { cx } from "@/utils/cx";
 import { Button } from "@/components/base/buttons/button";
 import { ButtonUtility } from "@/components/base/buttons/button-utility";
 import { ProgressBar } from "@/components/base/progress-indicators/progress-indicators";

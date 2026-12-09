@@ -1,7 +1,6 @@
 "use client";
 
 import { createContext, useContext, useState } from "react";
-import { cx } from "@/utils/cx";
 import { User01 } from "@untitledui/icons";
 import {
   Tag as AriaTag,
@@ -15,6 +14,7 @@ import type {
   TagProps as AriaTagProps,
 } from "react-aria-components";
 
+import { cx } from "@/utils/cx";
 import { Dot } from "@/components/foundations/dot-icon";
 
 import { TagCheckbox } from "./base-components/tag-checkbox";

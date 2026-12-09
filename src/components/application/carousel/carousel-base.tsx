@@ -9,7 +9,6 @@ import {
   useEffect,
   useState,
 } from "react";
-import { cx } from "@/utils/cx";
 import useEmblaCarousel from "embla-carousel-react";
 
 import type {
@@ -21,6 +20,8 @@ import type {
   Ref,
 } from "react";
 import type { UseEmblaCarouselType } from "embla-carousel-react";
+
+import { cx } from "@/utils/cx";
 
 type CarouselApi = UseEmblaCarouselType[1];
 type UseCarouselParameters = Parameters<typeof useEmblaCarousel>;

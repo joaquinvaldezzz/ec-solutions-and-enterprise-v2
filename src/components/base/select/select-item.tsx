@@ -1,13 +1,13 @@
 "use client";
 
 import { isValidElement, useContext } from "react";
-import { cx } from "@/utils/cx";
-import { isReactComponent } from "@/utils/is-react-component";
 import { Check } from "@untitledui/icons";
 import { ListBoxItem as AriaListBoxItem, Text as AriaText } from "react-aria-components";
 
 import type { ListBoxItemProps as AriaListBoxItemProps } from "react-aria-components";
 
+import { cx } from "@/utils/cx";
+import { isReactComponent } from "@/utils/is-react-component";
 import { Avatar } from "@/components/base/avatar/avatar";
 import { CheckboxBase } from "@/components/base/checkbox/checkbox";
 

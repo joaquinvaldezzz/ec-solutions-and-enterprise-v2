@@ -1,7 +1,6 @@
 "use client";
 
 import { createContext, useContext } from "react";
-import { cx } from "@/utils/cx";
 import { Radio as AriaRadio, RadioGroup as AriaRadioGroup } from "react-aria-components";
 
 import type { ReactNode, Ref } from "react";
@@ -9,6 +8,8 @@ import type {
   RadioGroupProps as AriaRadioGroupProps,
   RadioProps as AriaRadioProps,
 } from "react-aria-components";
+
+import { cx } from "@/utils/cx";
 
 export interface RadioGroupContextType {
   size?: "sm" | "md";

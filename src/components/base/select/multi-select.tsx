@@ -1,8 +1,6 @@
 "use client";
 
 import { isValidElement, useCallback, useRef, useState } from "react";
-import { cx } from "@/utils/cx";
-import { isReactComponent } from "@/utils/is-react-component";
 import { ChevronDown, SearchLg } from "@untitledui/icons";
 import { useFilter } from "react-aria";
 import {
@@ -19,6 +17,8 @@ import {
 import type { FC, ReactNode, RefAttributes } from "react";
 import type { Selection } from "react-aria-components";
 
+import { cx } from "@/utils/cx";
+import { isReactComponent } from "@/utils/is-react-component";
 import { Button } from "@/components/base/buttons/button";
 import { HintText } from "@/components/base/input/hint-text";
 import { Label } from "@/components/base/input/label";

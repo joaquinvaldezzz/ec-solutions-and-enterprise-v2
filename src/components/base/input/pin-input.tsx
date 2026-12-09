@@ -1,11 +1,11 @@
 "use client";
 
 import { createContext, useContext, useId } from "react";
-import { cx } from "@/utils/cx";
 import { OTPInput, OTPInputContext } from "input-otp";
 
 import type { ComponentPropsWithRef } from "react";
 
+import { cx } from "@/utils/cx";
 import { HintText } from "@/components/base/input/hint-text";
 import { Label as LabelBase } from "@/components/base/input/label";
 

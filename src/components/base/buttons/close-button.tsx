@@ -1,10 +1,11 @@
 "use client";
 
-import { cx } from "@/utils/cx";
 import { X as CloseIcon } from "@untitledui/icons";
 import { Button as AriaButton } from "react-aria-components";
 
 import type { ButtonProps as AriaButtonProps } from "react-aria-components";
+
+import { cx } from "@/utils/cx";
 
 const sizes = {
   xs: { root: "size-7", icon: "size-4" },

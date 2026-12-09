@@ -1,10 +1,11 @@
 "use client";
 
-import { cx } from "@/utils/cx";
 import { Checkbox as AriaCheckbox } from "react-aria-components";
 
 import type { ReactNode, Ref } from "react";
 import type { CheckboxProps as AriaCheckboxProps } from "react-aria-components";
+
+import { cx } from "@/utils/cx";
 
 export interface CheckboxBaseProps {
   size?: "sm" | "md";

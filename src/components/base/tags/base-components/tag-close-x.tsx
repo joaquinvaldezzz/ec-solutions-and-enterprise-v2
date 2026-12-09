@@ -1,11 +1,12 @@
 "use client";
 
-import { cx } from "@/utils/cx";
 import { XClose } from "@untitledui/icons";
 import { Button as AriaButton } from "react-aria-components";
 
 import type { RefAttributes } from "react";
 import type { ButtonProps as AriaButtonProps } from "react-aria-components";
+
+import { cx } from "@/utils/cx";
 
 interface TagCloseXProps extends AriaButtonProps, RefAttributes<HTMLButtonElement> {
   size?: "sm" | "md" | "lg";

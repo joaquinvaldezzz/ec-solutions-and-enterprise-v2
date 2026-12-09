@@ -1,10 +1,11 @@
 "use client";
 
 import { useState } from "react";
-import { cx } from "@/utils/cx";
 import { User01 } from "@untitledui/icons";
 
 import type { FC, ReactNode } from "react";
+
+import { cx } from "@/utils/cx";
 
 import { AvatarOnlineIndicator, VerifiedTick } from "./base-components";
 import { AvatarCount } from "./base-components/avatar-count";

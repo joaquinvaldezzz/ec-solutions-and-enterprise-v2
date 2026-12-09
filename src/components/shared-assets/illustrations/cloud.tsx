@@ -1,9 +1,10 @@
 "use client";
 
-import { cx } from "@/utils/cx";
 import { SearchLg } from "@untitledui/icons";
 
 import type { HTMLAttributes } from "react";
+
+import { cx } from "@/utils/cx";
 
 interface IllustrationProps extends HTMLAttributes<HTMLDivElement> {
   size?: "sm" | "md" | "lg";

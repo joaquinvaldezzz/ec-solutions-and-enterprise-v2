@@ -1,8 +1,8 @@
 "use client";
 
-import { cx } from "@/utils/cx";
-
 import type { SVGProps } from "react";
+
+import { cx } from "@/utils/cx";
 
 export const Square = (
   props: Omit<SVGProps<SVGSVGElement>, "size"> & { size?: "sm" | "md" | "lg" },

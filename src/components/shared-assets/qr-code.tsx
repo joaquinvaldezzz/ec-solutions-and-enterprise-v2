@@ -1,11 +1,12 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
-import { cx } from "@/utils/cx";
 import QRCodeStyling from "qr-code-styling";
 
 import type { HTMLAttributes } from "react";
 import type { Options as QRCodeStylingOptions } from "qr-code-styling";
+
+import { cx } from "@/utils/cx";
 
 const QRCodeFrameHandle = ({ className, ...props }: HTMLAttributes<HTMLDivElement>) => (
   <div

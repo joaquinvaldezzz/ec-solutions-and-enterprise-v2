@@ -1,8 +1,6 @@
 "use client";
 
 import { createContext, isValidElement, useContext } from "react";
-import { cx } from "@/utils/cx";
-import { isReactComponent } from "@/utils/is-react-component";
 import {
   Tab as AriaTab,
   TabList as AriaTabList,
@@ -19,6 +17,8 @@ import type {
   TabRenderProps as AriaTabRenderProps,
 } from "react-aria-components";
 
+import { cx } from "@/utils/cx";
+import { isReactComponent } from "@/utils/is-react-component";
 import { Badge } from "@/components/base/badges/badges";
 
 type Orientation = "horizontal" | "vertical";

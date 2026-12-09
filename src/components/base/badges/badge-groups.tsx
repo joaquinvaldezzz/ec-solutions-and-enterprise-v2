@@ -1,11 +1,12 @@
 "use client";
 
 import { isValidElement } from "react";
-import { cx, sortCx } from "@/utils/cx";
-import { isReactComponent } from "@/utils/is-react-component";
 import { ArrowRight } from "@untitledui/icons";
 
 import type { FC, ReactNode } from "react";
+
+import { cx, sortCx } from "@/utils/cx";
+import { isReactComponent } from "@/utils/is-react-component";
 
 type Size = "md" | "lg";
 type Color = "brand" | "warning" | "error" | "gray" | "success";

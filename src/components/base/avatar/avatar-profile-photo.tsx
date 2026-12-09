@@ -1,8 +1,9 @@
 "use client";
 
 import { useState } from "react";
-import { cx } from "@/utils/cx";
 import { User01 } from "@untitledui/icons";
+
+import { cx } from "@/utils/cx";
 
 import { type AvatarProps } from "./avatar";
 import { AvatarOnlineIndicator, VerifiedTick } from "./base-components";

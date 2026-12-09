@@ -1,11 +1,11 @@
 "use client";
 
 import { useId } from "react";
-import { cx } from "@/utils/cx";
 import { ChevronDown } from "@untitledui/icons";
 
 import type { SelectHTMLAttributes } from "react";
 
+import { cx } from "@/utils/cx";
 import { HintText } from "@/components/base/input/hint-text";
 import { Label } from "@/components/base/input/label";
 

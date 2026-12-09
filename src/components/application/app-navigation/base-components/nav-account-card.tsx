@@ -1,7 +1,6 @@
 "use client";
 
 import { useCallback, useEffect, useRef } from "react";
-import { cx } from "@/utils/cx";
 import {
   BookOpen01,
   ChevronSelectorVertical,
@@ -24,6 +23,7 @@ import type {
   Placement as AriaPlacement,
 } from "react-aria-components";
 
+import { cx } from "@/utils/cx";
 import { useBreakpoint } from "@/hooks/use-breakpoint";
 import { AvatarLabelGroup } from "@/components/base/avatar/avatar-label-group";
 import { Button } from "@/components/base/buttons/button";

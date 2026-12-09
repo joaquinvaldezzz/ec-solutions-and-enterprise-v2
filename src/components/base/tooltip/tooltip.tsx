@@ -1,6 +1,5 @@
 "use client";
 
-import { cx } from "@/utils/cx";
 import {
   Button as AriaButton,
   OverlayArrow as AriaOverlayArrow,
@@ -14,6 +13,8 @@ import type {
   TooltipProps as AriaTooltipProps,
   TooltipTriggerComponentProps as AriaTooltipTriggerComponentProps,
 } from "react-aria-components";
+
+import { cx } from "@/utils/cx";
 
 export interface TooltipProps
   extends AriaTooltipTriggerComponentProps, Omit<AriaTooltipProps, "children"> {

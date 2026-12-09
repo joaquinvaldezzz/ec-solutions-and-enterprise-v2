@@ -1,10 +1,10 @@
 "use client";
 
 import { useState } from "react";
-import { cx } from "@/utils/cx";
 import { ChevronSelectorVertical } from "@untitledui/icons";
 import { Button as AriaButton, MenuItem as AriaMenuItem } from "react-aria-components";
 
+import { cx } from "@/utils/cx";
 import { Avatar } from "@/components/base/avatar/avatar";
 import { Dropdown } from "@/components/base/dropdown/dropdown";
 

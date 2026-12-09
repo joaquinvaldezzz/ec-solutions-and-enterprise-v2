@@ -1,6 +1,5 @@
 "use client";
 
-import { cx } from "@/utils/cx";
 import {
   Dialog as AriaDialog,
   DialogTrigger as AriaDialogTrigger,
@@ -12,6 +11,8 @@ import type {
   DialogProps as AriaDialogProps,
   ModalOverlayProps as AriaModalOverlayProps,
 } from "react-aria-components";
+
+import { cx } from "@/utils/cx";
 
 export const DialogTrigger = AriaDialogTrigger;
 

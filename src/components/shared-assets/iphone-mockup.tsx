@@ -1,9 +1,10 @@
 "use client";
 
 import { useId } from "react";
-import { cx } from "@/utils/cx";
 
 import type { SVGProps } from "react";
+
+import { cx } from "@/utils/cx";
 
 interface IPhoneMockupProps extends SVGProps<SVGSVGElement> {
   /**

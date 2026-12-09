@@ -1,7 +1,6 @@
 "use client";
 
 import { useState } from "react";
-import { cx } from "@/utils/cx";
 import { DotsVertical, LifeBuoy01, Settings01 } from "@untitledui/icons";
 import { AnimatePresence, motion } from "motion/react";
 import {
@@ -12,6 +11,7 @@ import {
 
 import type { FC } from "react";
 
+import { cx } from "@/utils/cx";
 import { Avatar } from "@/components/base/avatar/avatar";
 import { ButtonUtility } from "@/components/base/buttons/button-utility";
 import { UntitledLogo } from "@/components/foundations/logo/untitledui-logo";

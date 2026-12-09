@@ -1,6 +1,5 @@
 "use client";
 
-import { cx, sortCx } from "@/utils/cx";
 import { Button as AriaButton, Link as AriaLink } from "react-aria-components";
 
 import type { ReactElement, ReactNode, RefAttributes } from "react";
@@ -8,6 +7,8 @@ import type {
   ButtonProps as AriaButtonProps,
   LinkProps as AriaLinkProps,
 } from "react-aria-components";
+
+import { cx, sortCx } from "@/utils/cx";
 
 import {
   AppleLogo,

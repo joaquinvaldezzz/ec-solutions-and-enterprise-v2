@@ -1,12 +1,12 @@
 "use client";
 
-import { cx } from "@/utils/cx";
 import { HelpCircle } from "@untitledui/icons";
 import { Label as AriaLabel } from "react-aria-components";
 
 import type { ReactNode, Ref } from "react";
 import type { LabelProps as AriaLabelProps } from "react-aria-components";
 
+import { cx } from "@/utils/cx";
 import { Tooltip, TooltipTrigger } from "@/components/base/tooltip/tooltip";
 
 interface LabelProps extends AriaLabelProps {

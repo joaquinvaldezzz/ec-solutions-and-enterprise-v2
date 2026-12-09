@@ -1,10 +1,11 @@
 "use client";
 
 import { isValidElement } from "react";
-import { cx } from "@/utils/cx";
-import { isReactComponent } from "@/utils/is-react-component";
 
 import type { FC, ReactNode } from "react";
+
+import { cx } from "@/utils/cx";
+import { isReactComponent } from "@/utils/is-react-component";
 
 interface NavMenuItemLinkProps {
   href: string;

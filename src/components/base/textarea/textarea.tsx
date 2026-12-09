@@ -1,7 +1,6 @@
 "use client";
 
 import React from "react";
-import { cx } from "@/utils/cx";
 import { TextArea as AriaTextArea, TextField as AriaTextField } from "react-aria-components";
 
 import type { ReactNode, Ref } from "react";
@@ -10,6 +9,7 @@ import type {
   TextFieldProps as AriaTextFieldProps,
 } from "react-aria-components";
 
+import { cx } from "@/utils/cx";
 import { HintText } from "@/components/base/input/hint-text";
 import { Label } from "@/components/base/input/label";
 

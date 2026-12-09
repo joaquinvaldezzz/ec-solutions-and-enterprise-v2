@@ -1,8 +1,6 @@
 "use client";
 
 import { isValidElement, useCallback, useContext, useRef, useState } from "react";
-import { cx } from "@/utils/cx";
-import { isReactComponent } from "@/utils/is-react-component";
 import { SearchLg } from "@untitledui/icons";
 import {
   ComboBox as AriaComboBox,
@@ -27,6 +25,8 @@ import type {
   ListBoxProps as AriaListBoxProps,
 } from "react-aria-components";
 
+import { cx } from "@/utils/cx";
+import { isReactComponent } from "@/utils/is-react-component";
 import { useResizeObserver } from "@/hooks/use-resize-observer";
 import { HintText } from "@/components/base/input/hint-text";
 import { Label } from "@/components/base/input/label";

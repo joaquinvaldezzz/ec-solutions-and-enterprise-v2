@@ -1,7 +1,6 @@
 "use client";
 
 import { useState } from "react";
-import { cx } from "@/utils/cx";
 import {
   ChevronDown,
   HelpCircle,
@@ -15,6 +14,7 @@ import { Button as AriaButton, SubmenuTrigger } from "react-aria-components";
 
 import type { Selection } from "react-aria-components";
 
+import { cx } from "@/utils/cx";
 import { Avatar } from "@/components/base/avatar/avatar";
 import { Dropdown } from "@/components/base/dropdown/dropdown";
 

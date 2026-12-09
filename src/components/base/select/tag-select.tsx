@@ -1,7 +1,6 @@
 "use client";
 
 import React, { createContext, useCallback, useContext, useRef, useState } from "react";
-import { cx } from "@/utils/cx";
 import { SearchLg } from "@untitledui/icons";
 import { FocusScope, useFilter, useFocusManager } from "react-aria";
 import {
@@ -30,6 +29,7 @@ import type {
 } from "react-aria-components";
 import type { ListData } from "react-stately";
 
+import { cx } from "@/utils/cx";
 import { useResizeObserver } from "@/hooks/use-resize-observer";
 import { Avatar } from "@/components/base/avatar/avatar";
 import { HintText } from "@/components/base/input/hint-text";

@@ -1,8 +1,8 @@
 "use client";
 
-import { cx } from "@/utils/cx";
-
 import type { HTMLAttributes } from "react";
+
+import { cx } from "@/utils/cx";
 
 export const SectionDivider = (props: HTMLAttributes<HTMLDivElement>) => {
   return (

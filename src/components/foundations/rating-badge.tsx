@@ -1,8 +1,8 @@
 "use client";
 
 import { type HTMLAttributes } from "react";
-import { cx } from "@/utils/cx";
 
+import { cx } from "@/utils/cx";
 import { RatingStars } from "@/components/foundations/rating-stars";
 
 export const Wreath = (props: HTMLAttributes<HTMLOrSVGElement>) => (

@@ -1,6 +1,5 @@
 "use client";
 
-import { cx } from "@/utils/cx";
 import { X as CloseIcon, Menu02 } from "@untitledui/icons";
 import {
   Button as AriaButton,
@@ -12,6 +11,7 @@ import {
 
 import type { PropsWithChildren } from "react";
 
+import { cx } from "@/utils/cx";
 import { UntitledLogo } from "@/components/foundations/logo/untitledui-logo";
 
 export const MobileNavigationHeader = ({ children }: PropsWithChildren) => {

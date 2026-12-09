@@ -1,7 +1,6 @@
 "use client";
 
 import { useRef, useState } from "react";
-import { cx } from "@/utils/cx";
 import { ChevronDown } from "@untitledui/icons";
 import {
   Button as AriaButton,
@@ -12,6 +11,7 @@ import {
 
 import type { ReactNode } from "react";
 
+import { cx } from "@/utils/cx";
 import { Button } from "@/components/base/buttons/button";
 import { UntitledLogo } from "@/components/foundations/logo/untitledui-logo";
 import { UntitledLogoMinimal } from "@/components/foundations/logo/untitledui-logo-minimal";

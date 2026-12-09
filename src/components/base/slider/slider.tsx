@@ -1,6 +1,5 @@
 "use client";
 
-import { cx, sortCx } from "@/utils/cx";
 import {
   Label as AriaLabel,
   Slider as AriaSlider,
@@ -10,6 +9,8 @@ import {
 } from "react-aria-components";
 
 import type { SliderProps as AriaSliderProps } from "react-aria-components";
+
+import { cx, sortCx } from "@/utils/cx";
 
 const styles = sortCx({
   default: "hidden",

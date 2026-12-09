@@ -1,7 +1,6 @@
 "use client";
 
 import { useCallback } from "react";
-import { cx } from "@/utils/cx";
 import { Check, ChevronRight, DotsVertical } from "@untitledui/icons";
 import {
   Button as AriaButton,
@@ -23,6 +22,8 @@ import type {
   SeparatorProps as AriaSeparatorProps,
   MenuItemRenderProps,
 } from "react-aria-components";
+
+import { cx } from "@/utils/cx";
 
 import { Avatar } from "../avatar/avatar";
 import { CheckboxBase } from "../checkbox/checkbox";

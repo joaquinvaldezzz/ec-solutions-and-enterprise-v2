@@ -1,7 +1,6 @@
 "use client";
 
 import { useState } from "react";
-import { cx } from "@/utils/cx";
 import {
   ArrowNarrowLeft,
   ArrowNarrowRight,
@@ -19,6 +18,7 @@ import { SubmenuTrigger } from "react-aria-components";
 
 import type { Selection } from "react-aria-components";
 
+import { cx } from "@/utils/cx";
 import { Button } from "@/components/base/buttons/button";
 import { Dropdown } from "@/components/base/dropdown/dropdown";
 

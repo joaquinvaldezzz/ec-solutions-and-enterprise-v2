@@ -1,7 +1,6 @@
 "use client";
 
 import { type ComponentPropsWithRef, type ReactNode, type RefAttributes } from "react";
-import { cx } from "@/utils/cx";
 import {
   Dialog as AriaDialog,
   DialogTrigger as AriaDialogTrigger,
@@ -15,6 +14,7 @@ import type {
   ModalRenderProps as AriaModalRenderProps,
 } from "react-aria-components";
 
+import { cx } from "@/utils/cx";
 import { CloseButton } from "@/components/base/buttons/close-button";
 
 interface ModalOverlayProps extends AriaModalOverlayProps, RefAttributes<HTMLDivElement> {}
